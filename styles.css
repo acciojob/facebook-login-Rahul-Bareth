@@ -15,6 +15,11 @@ body {
 
 .left img {
   width: 250px;
+  margin-left: 50px;
+}
+
+.left p {
+  white-space: nowrap;
 }
 
 form {
